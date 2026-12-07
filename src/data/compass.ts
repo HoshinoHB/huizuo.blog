@@ -67,7 +67,7 @@ export const compassData: CompassShelf[] = [
                         },
                         {
                                 label: "DNSHE",
-                                herf: "https://dnshe.com",
+                                href: "https://dnshe.com",
                                 note: "DNS和域名提供商",
                         },
 		],
