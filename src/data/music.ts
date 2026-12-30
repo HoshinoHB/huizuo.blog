@@ -12,7 +12,7 @@ import type { TrackDescriptor } from "@/types/musicConfig";
  * - source: 音频文件地址（相对 /public 或绝对 URL）
  * - duration: 曲目时长（秒，可选）
  */
-export const musicTracks: readonly TrackDescriptor[] = [
+//  export const musicTracks: readonly TrackDescriptor[] = [
 	{
 		id: "1",
 		title: "Constant Moderato",
