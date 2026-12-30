@@ -12,29 +12,29 @@ import type { TrackDescriptor } from "@/types/musicConfig";
  * - source: 音频文件地址（相对 /public 或绝对 URL）
  * - duration: 曲目时长（秒，可选）
  */
-//  export const musicTracks: readonly TrackDescriptor[] = [
-	{
-		id: "1",
-		title: "Constant Moderato",
-		artist: "ブルーアーカイブ",
-		cover: "assets/images/music/ constant_moderato.webp",
-		source: "/assets/music/url/constant_moderato.webp",
-		duration: 241,
-	},
-	{
-		id: "2",
-		title: "Unwelcome School",
-		artist: "ブルーアーカイブ",
-		cover: "assets/images/music/hitori.webp",
-		source: "/assets/music/url/hitori.mp3",
-		duration: 253,
-	},
-	{
-		id: "3",
-		title: "准备出发",
-		artist: "ブルーアーカイブ",
-		cover: "assets/images/music/eady_go.webp",
-		source: "/assets/music/url/eady_go.mp3",
-		duration: 245,
-	},
-];
+// export const musicTracks: readonly TrackDescriptor[] = [
+//	{
+//		id: "1",
+//		title: "Constant Moderato",
+//		artist: "ブルーアーカイブ",
+//		cover: "assets/images/music/ constant_moderato.webp",
+//		source: "/assets/music/url/constant_moderato.webp",
+//		duration: 241,
+//	},
+//	{
+//		id: "2",
+//		title: "Unwelcome School",
+//		artist: "ブルーアーカイブ",
+//		cover: "assets/images/music/hitori.webp",
+//		source: "/assets/music/url/hitori.mp3",
+//		duration: 253,
+//	},
+//	{
+//		id: "3",
+//		title: "准备出发",
+//		artist: "ブルーアーカイブ",
+//		cover: "assets/images/music/eady_go.webp",
+//		source: "/assets/music/url/eady_go.mp3",
+//		duration: 245,
+//	},
+// ];
