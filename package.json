@@ -124,6 +124,7 @@
 		"@astrojs/ts-plugin": "^1.11.0",
 		"@axe-core/playwright": "^4.14.0",
 		"@biomejs/biome": "2.6.8",
+		"@img/sharp-wasm32": "0.35.5",
 		"@lhci/cli": "0.16.1",
 		"@playwright/test": "^1.65.0",
 		"@rollup/plugin-yaml": "^5.0.1",
@@ -141,5 +142,5 @@
 	"engines": {
 		"node": ">=26.13.0"
 	},
-	"packageManager": "pnpm@11.28.2"
+	"packageManager": "pnpm@12.31.0"
 }
